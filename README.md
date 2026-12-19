@@ -1,4 +1,4 @@
-# EduPulse ERP — Student Management System (SMS)
+# Janakpur Collage ERP — Student Management System (SMS)
 
 A full-stack, role-based Student Management System built with **React + Tailwind CSS + Recharts** on the frontend and **Node.js + Express.js + JSON file persistence** on the backend.
 
