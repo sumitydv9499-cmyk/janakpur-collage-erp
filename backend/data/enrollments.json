@@ -1,0 +1,15 @@
+[
+  {
+    "id": "enr_seed_1",
+    "studentId": "STU2024001",
+    "studentName": "Aarav Sharma",
+    "course": "B.Tech Computer Science",
+    "department": "Computer Science and Engineering",
+    "semester": 5,
+    "academicYear": "2026-2027",
+    "batch": "CSE Batch 2024–2028",
+    "section": "Section A",
+    "status": "Enrolled",
+    "enrolledAt": "2026-08-10T09:00:00.000Z"
+  }
+]

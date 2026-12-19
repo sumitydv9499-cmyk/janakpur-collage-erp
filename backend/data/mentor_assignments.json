@@ -1,0 +1,13 @@
+[
+  {
+    "id": "mnt_seed_1",
+    "teacherId": "TCH1001",
+    "teacherName": "Dr. Eleanor Vance",
+    "teacherEmail": "teacher@sms.local",
+    "studentId": "STU2024001",
+    "studentName": "Aarav Sharma",
+    "department": "Computer Science and Engineering",
+    "notes": "Academic advisor for Fall 2026.",
+    "assignedAt": "2026-08-12T10:00:00.000Z"
+  }
+]

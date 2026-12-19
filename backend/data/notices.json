@@ -1,0 +1,44 @@
+[
+  {
+    "id": "ntc_seed_1",
+    "title": "Fall 2026 End-Semester Examination Schedule Released",
+    "content": "End-semester theory and practical examinations will commence from December 5, 2026. Students must verify their admit cards and attendance eligibility (>= 75%) before November 28.",
+    "category": "Examination",
+    "priority": "Important",
+    "targetRole": "All",
+    "department": "All",
+    "authorId": "usr_admin_1",
+    "authorName": "System Administrator",
+    "authorRole": "admin",
+    "createdAt": "2026-12-15T09:00:00.000Z",
+    "updatedAt": "2026-12-15T09:00:00.000Z"
+  },
+  {
+    "id": "ntc_seed_2",
+    "title": "Faculty Grade Submission Window Reminder",
+    "content": "All faculty members are reminded that examination marks entered into the portal can only be edited by teachers within 24 hours of submission. Contact the Admin office for post-lock corrections.",
+    "category": "Academic",
+    "priority": "Normal",
+    "targetRole": "teacher",
+    "department": "All",
+    "authorId": "usr_admin_1",
+    "authorName": "System Administrator",
+    "authorRole": "admin",
+    "createdAt": "2026-12-16T11:30:00.000Z",
+    "updatedAt": "2026-12-16T11:30:00.000Z"
+  },
+  {
+    "id": "ntc_seed_3",
+    "title": "Distributed Systems Lab Assignment Review",
+    "content": "CSE Semester 5 students should bring their lab notebooks for final project evaluation on Friday at 10:00 AM in Block A - Room 301.",
+    "category": "General",
+    "priority": "Normal",
+    "targetRole": "student",
+    "department": "Computer Science and Engineering",
+    "authorId": "usr_teacher_1",
+    "authorName": "Dr. Eleanor Vance",
+    "authorRole": "teacher",
+    "createdAt": "2026-12-17T14:00:00.000Z",
+    "updatedAt": "2026-12-17T14:00:00.000Z"
+  }
+]

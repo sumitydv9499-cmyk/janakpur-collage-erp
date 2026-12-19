@@ -1,0 +1,32 @@
+[
+  {
+    "id": "att_1797610279015_46bk",
+    "date": "2026-12-18",
+    "department": "Computer Science and Engineering",
+    "semester": 1,
+    "subject": "english",
+    "takenById": "usr_admin_1",
+    "takenByName": "System Administrator",
+    "takenByRole": "admin",
+    "records": [
+      {
+        "studentId": "STU2024008",
+        "fullName": "Ananya Verma",
+        "status": "Present"
+      },
+      {
+        "studentId": "SUMIT112",
+        "fullName": "sumit yadav",
+        "status": "Present"
+      }
+    ],
+    "summary": {
+      "present": 2,
+      "absent": 0,
+      "late": 0,
+      "total": 2
+    },
+    "createdAt": "2026-12-18T16:11:19.015Z",
+    "updatedAt": "2026-12-18T16:11:19.015Z"
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "usr_admin_1",
+    "username": "admin",
+    "email": "admin@sms.local",
+    "fullName": "System Administrator",
+    "role": "admin",
+    "passwordHash": "$2a$10$z/65Ijb3uMGQLy9e8W/Rle3fE/vNjE56SCA3.XWGzvEoPQulDSf92"
+  },
+  {
+    "id": "usr_teacher_1",
+    "username": "teacher",
+    "email": "teacher@sms.local",
+    "fullName": "Dr. Eleanor Vance",
+    "role": "teacher",
+    "teacherId": "TCH1001",
+    "passwordHash": "$2a$10$R1.WgpDxvj80oKdTMydfHu9BcJoUI1rR0zEQeGBVsBJAS/Mnu8la."
+  },
+  {
+    "id": "usr_student_1",
+    "username": "student",
+    "email": "student@sms.local",
+    "fullName": "Aarav Sharma",
+    "role": "student",
+    "studentId": "STU2024001",
+    "passwordHash": "$2a$10$BTH5xbVisVG9irs42wwW6eGJda7JaJOFIMYnny6B6RByAHG2kPSw6"
+  },
+  {
+    "id": "usr_student_1797613880190_ettg",
+    "username": "sumit112",
+    "email": "sumit123@gmail.com",
+    "fullName": "sumit yadav",
+    "role": "student",
+    "studentId": "SUMIT112",
+    "passwordHash": "$2a$10$MpQzNQmDEZ42vbmkitS6aO8zKcZhpqmmV//KZ4GEZH.Nbbk.u48H6"
+  },
+  {
+    "id": "usr_teacher_1797617975269_2dcs",
+    "username": "tch111",
+    "email": "tiyagi@gmail.com",
+    "fullName": "Dr.Tiyagi sharma",
+    "role": "teacher",
+    "teacherId": "TCH111",
+    "passwordHash": "$2a$10$mvON6N9SNSH.yCjnOJQeh.eqoVSk.3YoM16y/nldluHVxeh3cDwt6"
+  }
+]

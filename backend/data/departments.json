@@ -1,0 +1,57 @@
+[
+  {
+    "id": "dept_cse",
+    "departmentId": "DEPT-CSE",
+    "code": "CSE",
+    "name": "Computer Science and Engineering",
+    "description": "Focuses on algorithms, distributed computing, AI, and software engineering.",
+    "head": "Dr. Eleanor Vance",
+    "status": "Active",
+    "createdAt": "2024-01-10T09:00:00.000Z",
+    "updatedAt": "2026-12-18T16:20:07.326Z"
+  },
+  {
+    "id": "dept_it",
+    "departmentId": "DEPT-IT",
+    "code": "IT",
+    "name": "Information Technology",
+    "description": "Focuses on enterprise systems, cloud infrastructure, and cybersecurity.",
+    "head": "Dr. Marcus Chen",
+    "status": "Active",
+    "createdAt": "2024-01-10T09:00:00.000Z",
+    "updatedAt": "2026-12-18T16:20:07.326Z"
+  },
+  {
+    "id": "dept_ece",
+    "departmentId": "DEPT-ECE",
+    "code": "ECE",
+    "name": "Electronics and Communication",
+    "description": "Focuses on VLSI design, embedded systems, and signal processing.",
+    "head": "Dr. Priya Nair",
+    "status": "Active",
+    "createdAt": "2024-01-10T09:00:00.000Z",
+    "updatedAt": "2026-12-18T16:20:07.326Z"
+  },
+  {
+    "id": "dept_me",
+    "departmentId": "DEPT-ME",
+    "code": "ME",
+    "name": "Mechanical Engineering",
+    "description": "Focuses on thermodynamics, robotics, CAD/CAM, and manufacturing.",
+    "head": "Dr. Robert Sterling",
+    "status": "Active",
+    "createdAt": "2024-01-10T09:00:00.000Z",
+    "updatedAt": "2026-12-18T16:20:07.326Z"
+  },
+  {
+    "id": "dept_ce",
+    "departmentId": "DEPT-CE",
+    "code": "CE",
+    "name": "Civil Engineering",
+    "description": "Focuses on structural engineering, geotechnics, and sustainable infrastructure.",
+    "head": "Dr. Sofia Alvarez",
+    "status": "Active",
+    "createdAt": "2024-01-10T09:00:00.000Z",
+    "updatedAt": "2026-12-18T16:20:07.326Z"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "crs_cse_btech",
+    "courseId": "CRS-101",
+    "code": "BTCSE",
+    "name": "B.Tech Computer Science",
+    "department": "Computer Science and Engineering",
+    "durationYears": 4,
+    "totalSemesters": 8,
+    "courseType": "Undergraduate",
+    "description": "4-year undergraduate engineering program in Computer Science.",
+    "status": "Active",
+    "createdAt": "2024-01-10T09:00:00.000Z",
+    "updatedAt": "2026-12-18T16:20:07.326Z"
+  },
+  {
+    "id": "crs_it_btech",
+    "courseId": "CRS-102",
+    "code": "BTIT",
+    "name": "B.Tech Information Technology",
+    "department": "Information Technology",
+    "durationYears": 4,
+    "totalSemesters": 8,
+    "courseType": "Undergraduate",
+    "description": "4-year undergraduate program in Information Technology and Cloud Systems.",
+    "status": "Active",
+    "createdAt": "2024-01-10T09:00:00.000Z",
+    "updatedAt": "2026-12-18T16:20:07.326Z"
+  },
+  {
+    "id": "crs_ece_btech",
+    "courseId": "CRS-103",
+    "code": "BTECE",
+    "name": "B.Tech Electronics & Comm.",
+    "department": "Electronics and Communication",
+    "durationYears": 4,
+    "totalSemesters": 8,
+    "courseType": "Undergraduate",
+    "description": "4-year undergraduate program in Electronics and Communication.",
+    "status": "Active",
+    "createdAt": "2024-01-10T09:00:00.000Z",
+    "updatedAt": "2026-12-18T16:20:07.326Z"
+  },
+  {
+    "id": "crs_me_btech",
+    "courseId": "CRS-104",
+    "code": "BTME",
+    "name": "B.Tech Mechanical Engineering",
+    "department": "Mechanical Engineering",
+    "durationYears": 4,
+    "totalSemesters": 8,
+    "courseType": "Undergraduate",
+    "description": "4-year undergraduate program in Mechanical Engineering and Robotics.",
+    "status": "Active",
+    "createdAt": "2024-01-10T09:00:00.000Z",
+    "updatedAt": "2026-12-18T16:20:07.326Z"
+  },
+  {
+    "id": "crs_ce_btech",
+    "courseId": "CRS-105",
+    "code": "BTCE",
+    "name": "B.Tech Civil Engineering",
+    "department": "Civil Engineering",
+    "durationYears": 4,
+    "totalSemesters": 8,
+    "courseType": "Undergraduate",
+    "description": "4-year undergraduate program in Civil and Structural Engineering.",
+    "status": "Active",
+    "createdAt": "2024-01-10T09:00:00.000Z",
+    "updatedAt": "2026-12-18T16:20:07.326Z"
+  }
+]

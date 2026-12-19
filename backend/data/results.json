@@ -1,0 +1,121 @@
+[
+  {
+    "id": "res_seed_1",
+    "studentId": "STU2024001",
+    "studentName": "Aarav Sharma",
+    "fatherName": "Rajesh Sharma",
+    "motherName": "Meera Sharma",
+    "enrollmentNo": "22044041001",
+    "rollNo": "BT/CS/24/001",
+    "course": "Bachelor of Technology",
+    "branch": "Bachelor of Technology (Computer Science & Engineering)",
+    "semester": 5,
+    "className": "B.Tech (Computer Science & Engineering) V SEM",
+    "examTitle": "B.Tech (Computer Science & Engineering) V SEM EXAMINATION ODD SEMESTER EXAM 2026-27",
+    "published": true,
+    "subjects": [
+      {
+        "subjectCode": "CS501",
+        "subjectTitle": "DISTRIBUTED SYSTEMS",
+        "credit": 4,
+        "grade": "A+",
+        "gradePoint": 9,
+        "creditGradePoint": 36,
+        "passed": true
+      },
+      {
+        "subjectCode": "CS502",
+        "subjectTitle": "ALGORITHMS & COMPLEXITY LAB",
+        "credit": 2,
+        "grade": "A",
+        "gradePoint": 8,
+        "creditGradePoint": 16,
+        "passed": true
+      },
+      {
+        "subjectCode": "OEC503",
+        "subjectTitle": "CYBER LAW & ETHICS",
+        "credit": 3,
+        "grade": "B+",
+        "gradePoint": 7,
+        "creditGradePoint": 21,
+        "passed": true
+      },
+      {
+        "subjectCode": "PROJCS50",
+        "subjectTitle": "MINOR PROJECT - I",
+        "credit": 3,
+        "grade": "A",
+        "gradePoint": 8,
+        "creditGradePoint": 24,
+        "passed": true
+      }
+    ],
+    "totalCredits": 12,
+    "totalCreditPoints": 97,
+    "sgpa": 8.08,
+    "cgpa": 7.95,
+    "cumulativeCredits": 92,
+    "equivalentPercentage": 79.5,
+    "resultStatus": "PASS",
+    "division": "First Division",
+    "unclearSubjectCodes": "",
+    "createdAt": "2026-12-10T10:00:00.000Z",
+    "updatedAt": "2026-12-18T18:23:38.650Z"
+  },
+  {
+    "id": "res_seed_2",
+    "studentId": "STU2024001",
+    "studentName": "Aarav Sharma",
+    "fatherName": "Rajesh Sharma",
+    "motherName": "Meera Sharma",
+    "enrollmentNo": "22044041001",
+    "rollNo": "BT/CS/24/001",
+    "course": "Bachelor of Technology",
+    "branch": "Bachelor of Technology (Computer Science & Engineering)",
+    "semester": 4,
+    "className": "B.Tech (Computer Science & Engineering) IV SEM",
+    "examTitle": "B.Tech (Computer Science & Engineering) IV SEM EXAMINATION EVEN SEMESTER EXAM 2025-26",
+    "published": true,
+    "subjects": [
+      {
+        "subjectCode": "CS401",
+        "subjectTitle": "OPERATING SYSTEMS",
+        "credit": 4,
+        "grade": "A",
+        "gradePoint": 8,
+        "creditGradePoint": 32,
+        "passed": true
+      },
+      {
+        "subjectCode": "CS402",
+        "subjectTitle": "DATABASE MANAGEMENT SYSTEMS",
+        "credit": 4,
+        "grade": "A+",
+        "gradePoint": 9,
+        "creditGradePoint": 36,
+        "passed": true
+      },
+      {
+        "subjectCode": "CS403",
+        "subjectTitle": "COMPUTER NETWORKS",
+        "credit": 4,
+        "grade": "B+",
+        "gradePoint": 7,
+        "creditGradePoint": 28,
+        "passed": true
+      }
+    ],
+    "totalCredits": 12,
+    "totalCreditPoints": 96,
+    "sgpa": 8,
+    "cgpa": 7.88,
+    "cumulativeCredits": 80,
+    "equivalentPercentage": 78.8,
+    "resultStatus": "PASS",
+    "division": "First Division",
+    "unclearSubjectCodes": "",
+    "createdAt": "2026-06-15T10:00:00.000Z",
+    "updatedAt": "2026-12-18T18:23:40.852Z"
+  }
+]

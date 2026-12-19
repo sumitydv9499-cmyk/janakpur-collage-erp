@@ -1,0 +1,45 @@
+[
+  {
+    "id": "exm_1797609997617_np77",
+    "examName": "final 2026",
+    "examType": "Final",
+    "subject": "English",
+    "department": "Computer Science and Engineering",
+    "semester": 1,
+    "examDate": "2026-12-18",
+    "maxMarks": 80,
+    "passingMarks": 22,
+    "enteredById": "usr_teacher_1",
+    "enteredByName": "Dr. Eleanor Vance",
+    "enteredByRole": "teacher",
+    "records": [
+      {
+        "studentId": "STU2024008",
+        "fullName": "Ananya Verma",
+        "marksObtained": 50,
+        "percentage": 62.5,
+        "grade": "C",
+        "passed": true,
+        "remarks": ""
+      },
+      {
+        "studentId": "SUMIT112",
+        "fullName": "sumit yadav",
+        "marksObtained": 70,
+        "percentage": 87.5,
+        "grade": "A",
+        "passed": true,
+        "remarks": ""
+      }
+    ],
+    "summary": {
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "averageMarks": 60,
+      "highestMarks": 70
+    },
+    "createdAt": "2026-12-18T16:06:37.617Z",
+    "updatedAt": "2026-12-18T16:06:37.617Z"
+  }
+]

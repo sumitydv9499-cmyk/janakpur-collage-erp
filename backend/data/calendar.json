@@ -1,0 +1,22 @@
+[
+  {
+    "id": "cal_seed_1",
+    "title": "Winter Break",
+    "eventType": "Holiday",
+    "startDate": "2026-12-24",
+    "endDate": "2027-01-03",
+    "description": "University closed for winter holidays.",
+    "createdBy": "System Administrator",
+    "createdAt": "2026-08-01T09:00:00.000Z"
+  },
+  {
+    "id": "cal_seed_2",
+    "title": "Spring 2027 Semester Orientation",
+    "eventType": "Event",
+    "startDate": "2027-01-12",
+    "endDate": "2027-01-12",
+    "description": "Academic orientation and course registration.",
+    "createdBy": "System Administrator",
+    "createdAt": "2026-11-01T09:00:00.000Z"
+  }
+]

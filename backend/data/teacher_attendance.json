@@ -1,0 +1,55 @@
+[
+  {
+    "id": "tatt_1797596484182_gim4",
+    "date": "2026-12-18",
+    "department": "All",
+    "takenById": "usr_admin_1",
+    "takenByName": "System Administrator",
+    "records": [
+      {
+        "teacherId": "TCH1001",
+        "fullName": "Dr. Eleanor Vance",
+        "subject": "Distributed Systems & Algorithms",
+        "department": "Computer Science and Engineering",
+        "status": "Present"
+      },
+      {
+        "teacherId": "TCH1002",
+        "fullName": "Dr. Marcus Chen",
+        "subject": "Cloud Architecture & Security",
+        "department": "Information Technology",
+        "status": "Present"
+      },
+      {
+        "teacherId": "TCH1003",
+        "fullName": "Dr. Priya Nair",
+        "subject": "VLSI & Embedded Systems",
+        "department": "Electronics and Communication",
+        "status": "Present"
+      },
+      {
+        "teacherId": "TCH1004",
+        "fullName": "Prof. Robert Sterling",
+        "subject": "Thermodynamics & Robotics",
+        "department": "Mechanical Engineering",
+        "status": "Present"
+      },
+      {
+        "teacherId": "TCH1005",
+        "fullName": "Dr. Sofia Alvarez",
+        "subject": "Structural Mechanics",
+        "department": "Civil Engineering",
+        "status": "On Leave"
+      }
+    ],
+    "summary": {
+      "present": 4,
+      "absent": 0,
+      "late": 0,
+      "onLeave": 1,
+      "total": 5
+    },
+    "createdAt": "2026-12-18T12:21:24.182Z",
+    "updatedAt": "2026-12-18T12:21:24.182Z"
+  }
+]

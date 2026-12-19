@@ -1,0 +1,11 @@
+[
+  {
+    "id": "fee_seed_1",
+    "course": "B.Tech Computer Science",
+    "semester": 5,
+    "title": "Semester 5 Tuition & Lab Fee",
+    "amount": 2450,
+    "dueDate": "2026-12-30",
+    "createdAt": "2026-08-01T09:00:00.000Z"
+  }
+]

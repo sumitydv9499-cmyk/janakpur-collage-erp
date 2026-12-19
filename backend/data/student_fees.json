@@ -1,0 +1,16 @@
+[
+  {
+    "id": "sfee_seed_1",
+    "studentId": "STU2024001",
+    "studentName": "Aarav Sharma",
+    "department": "Computer Science and Engineering",
+    "feeStructureId": "fee_seed_1",
+    "title": "Semester 5 Tuition & Lab Fee",
+    "semester": 5,
+    "amountDue": 2450,
+    "amountPaid": 1450,
+    "dueDate": "2026-12-30",
+    "status": "Partial",
+    "createdAt": "2026-08-10T09:00:00.000Z"
+  }
+]

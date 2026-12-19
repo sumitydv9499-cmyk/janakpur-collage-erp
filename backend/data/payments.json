@@ -1,0 +1,14 @@
+[
+  {
+    "id": "pay_seed_1",
+    "receiptNumber": "RCP-849201",
+    "studentFeeId": "sfee_seed_1",
+    "studentId": "STU2024001",
+    "studentName": "Aarav Sharma",
+    "title": "Semester 5 Tuition & Lab Fee",
+    "amount": 1450,
+    "method": "Bank Transfer",
+    "recordedBy": "System Administrator",
+    "paidAt": "2026-08-15T11:30:00.000Z"
+  }
+]

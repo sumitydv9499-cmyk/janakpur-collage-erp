@@ -1,0 +1,58 @@
+[
+  {
+    "id": "sem_fall_2026_1",
+    "semesterId": "SEM-2026-1",
+    "name": "Semester 1 (Fall 2026)",
+    "semesterNumber": 1,
+    "academicYear": "2026-2027",
+    "startDate": "2026-08-10",
+    "endDate": "2026-12-20",
+    "examStartDate": "2026-12-05",
+    "examEndDate": "2026-12-18",
+    "status": "Active",
+    "createdAt": "2026-07-01T09:00:00.000Z",
+    "updatedAt": "2026-12-18T16:39:37.957Z"
+  },
+  {
+    "id": "sem_fall_2026_3",
+    "semesterId": "SEM-2026-3",
+    "name": "Semester 3 (Fall 2026)",
+    "semesterNumber": 3,
+    "academicYear": "2026-2027",
+    "startDate": "2026-08-10",
+    "endDate": "2026-12-20",
+    "examStartDate": "2026-12-05",
+    "examEndDate": "2026-12-18",
+    "status": "Active",
+    "createdAt": "2026-07-01T09:00:00.000Z",
+    "updatedAt": "2026-12-18T16:39:37.020Z"
+  },
+  {
+    "id": "sem_fall_2026_5",
+    "semesterId": "SEM-2026-5",
+    "name": "Semester 5 (Fall 2026)",
+    "semesterNumber": 5,
+    "academicYear": "2026-2027",
+    "startDate": "2026-08-10",
+    "endDate": "2026-12-20",
+    "examStartDate": "2026-12-05",
+    "examEndDate": "2026-12-18",
+    "status": "Active",
+    "createdAt": "2026-07-01T09:00:00.000Z",
+    "updatedAt": "2026-12-18T16:20:07.326Z"
+  },
+  {
+    "id": "sem_spring_2027_6",
+    "semesterId": "SEM-2027-6",
+    "name": "Semester 6 (Spring 2027)",
+    "semesterNumber": 6,
+    "academicYear": "2026-2027",
+    "startDate": "2027-01-12",
+    "endDate": "2027-05-25",
+    "examStartDate": "2027-05-10",
+    "examEndDate": "2027-05-22",
+    "status": "Active",
+    "createdAt": "2026-11-01T09:00:00.000Z",
+    "updatedAt": "2026-12-18T16:39:39.508Z"
+  }
+]

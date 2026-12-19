@@ -1,0 +1,1633 @@
+[
+  {
+    "id": "stu_001",
+    "studentId": "STU2024001",
+    "fullName": "Aarav Sharma jha",
+    "email": "student@sms.local",
+    "phoneNumber": "+1 (555) 301-1000",
+    "gender": "Male",
+    "dateOfBirth": "2002-01-01",
+    "address": "100 University Ave, Apt 1, Springfield",
+    "department": "Computer Science and Engineering",
+    "course": "B.Tech Computer Science",
+    "semester": 5,
+    "admissionDate": "2024-08-12",
+    "enrollmentStatus": "Active",
+    "attendancePercentage": 100,
+    "gpa": 3.82,
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.82,
+        "marks": 96,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 3.94,
+        "marks": 99,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 3",
+        "gpa": 3.7,
+        "marks": 93,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 4",
+        "gpa": 3.82,
+        "marks": 96,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 5",
+        "gpa": 3.94,
+        "marks": 99,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2024-08-12T09:00:00.000Z",
+    "updatedAt": "2026-12-18T18:24:52.797Z"
+  },
+  {
+    "id": "stu_002",
+    "studentId": "STU2024002",
+    "fullName": "Maya Lin",
+    "email": "maya.lin@sms.local",
+    "phoneNumber": "+1 (555) 301-1001",
+    "gender": "Female",
+    "dateOfBirth": "2003-02-04",
+    "address": "107 University Ave, Apt 2, Springfield",
+    "department": "Computer Science and Engineering",
+    "course": "B.Tech Computer Science",
+    "semester": 6,
+    "admissionDate": "2023-08-14",
+    "enrollmentStatus": "Active",
+    "attendancePercentage": 96.2,
+    "gpa": 3.91,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.91,
+        "marks": 98,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 4,
+        "marks": 100,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 3",
+        "gpa": 3.8,
+        "marks": 95,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 4",
+        "gpa": 3.91,
+        "marks": 98,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 5",
+        "gpa": 4,
+        "marks": 100,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 6",
+        "gpa": 3.8,
+        "marks": 95,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2023-08-14T09:00:00.000Z",
+    "updatedAt": "2026-11-02T12:00:00.000Z"
+  },
+  {
+    "id": "stu_003",
+    "studentId": "STU2024003",
+    "fullName": "Liam OConnor",
+    "email": "liam.oconnor@sms.local",
+    "phoneNumber": "+1 (555) 301-1002",
+    "gender": "Male",
+    "dateOfBirth": "2004-03-07",
+    "address": "114 University Ave, Apt 3, Springfield",
+    "department": "Computer Science and Engineering",
+    "course": "B.Tech Computer Science",
+    "semester": 4,
+    "admissionDate": "2024-08-15",
+    "enrollmentStatus": "Active",
+    "attendancePercentage": 88,
+    "gpa": 3.45,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.45,
+        "marks": 86,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 3.56,
+        "marks": 89,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 3",
+        "gpa": 3.34,
+        "marks": 84,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 4",
+        "gpa": 3.45,
+        "marks": 86,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2024-08-15T09:00:00.000Z",
+    "updatedAt": "2026-11-03T12:00:00.000Z"
+  },
+  {
+    "id": "stu_004",
+    "studentId": "STU2024004",
+    "fullName": "Zara Patel",
+    "email": "zara.patel@sms.local",
+    "phoneNumber": "+1 (555) 301-1003",
+    "gender": "Female",
+    "dateOfBirth": "2005-04-10",
+    "address": "121 University Ave, Apt 4, Springfield",
+    "department": "Computer Science and Engineering",
+    "course": "B.Tech Computer Science",
+    "semester": 3,
+    "admissionDate": "2025-08-10",
+    "enrollmentStatus": "Active",
+    "attendancePercentage": 91.5,
+    "gpa": 3.67,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.67,
+        "marks": 92,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 3.78,
+        "marks": 95,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 3",
+        "gpa": 3.56,
+        "marks": 89,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2025-08-10T09:00:00.000Z",
+    "updatedAt": "2026-11-04T12:00:00.000Z"
+  },
+  {
+    "id": "stu_005",
+    "studentId": "STU2024005",
+    "fullName": "Noah Kim",
+    "email": "noah.kim@sms.local",
+    "phoneNumber": "+1 (555) 301-1004",
+    "gender": "Male",
+    "dateOfBirth": "2006-05-13",
+    "address": "128 University Ave, Apt 5, Springfield",
+    "department": "Computer Science and Engineering",
+    "course": "B.Tech Computer Science",
+    "semester": 7,
+    "admissionDate": "2023-01-18",
+    "enrollmentStatus": "Active",
+    "attendancePercentage": 79.4,
+    "gpa": 3.12,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.12,
+        "marks": 78,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 3.23,
+        "marks": 81,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 3",
+        "gpa": 3.01,
+        "marks": 75,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 4",
+        "gpa": 3.12,
+        "marks": 78,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 5",
+        "gpa": 3.23,
+        "marks": 81,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 6",
+        "gpa": 3.01,
+        "marks": 75,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 7",
+        "gpa": 3.12,
+        "marks": 78,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2023-01-18T09:00:00.000Z",
+    "updatedAt": "2026-11-05T12:00:00.000Z"
+  },
+  {
+    "id": "stu_006",
+    "studentId": "STU2024006",
+    "fullName": "Chloe Dubois",
+    "email": "chloe.dubois@sms.local",
+    "phoneNumber": "+1 (555) 301-1005",
+    "gender": "Female",
+    "dateOfBirth": "2002-06-16",
+    "address": "135 University Ave, Apt 6, Springfield",
+    "department": "Computer Science and Engineering",
+    "course": "B.Tech Computer Science",
+    "semester": 2,
+    "admissionDate": "2025-08-12",
+    "enrollmentStatus": "Active",
+    "attendancePercentage": 90,
+    "gpa": 3.54,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.54,
+        "marks": 89,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 3.65,
+        "marks": 91,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2025-08-12T09:00:00.000Z",
+    "updatedAt": "2026-11-06T12:00:00.000Z"
+  },
+  {
+    "id": "stu_007",
+    "studentId": "STU2024007",
+    "fullName": "Ethan Brooks",
+    "email": "ethan.brooks@sms.local",
+    "phoneNumber": "+1 (555) 301-1006",
+    "gender": "Male",
+    "dateOfBirth": "2003-07-19",
+    "address": "142 University Ave, Apt 7, Springfield",
+    "department": "Computer Science and Engineering",
+    "course": "B.Tech Computer Science",
+    "semester": 8,
+    "admissionDate": "2022-08-10",
+    "enrollmentStatus": "Graduated",
+    "attendancePercentage": 93.1,
+    "gpa": 3.76,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.76,
+        "marks": 94,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 3.87,
+        "marks": 97,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 3",
+        "gpa": 3.65,
+        "marks": 91,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 4",
+        "gpa": 3.76,
+        "marks": 94,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 5",
+        "gpa": 3.87,
+        "marks": 97,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 6",
+        "gpa": 3.65,
+        "marks": 91,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 7",
+        "gpa": 3.76,
+        "marks": 94,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 8",
+        "gpa": 3.87,
+        "marks": 97,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2022-08-10T09:00:00.000Z",
+    "updatedAt": "2026-11-07T12:00:00.000Z"
+  },
+  {
+    "id": "stu_008",
+    "studentId": "STU2024008",
+    "fullName": "Ananya Verma",
+    "email": "ananya.verma@sms.local",
+    "phoneNumber": "+1 (555) 301-1007",
+    "gender": "Female",
+    "dateOfBirth": "2004-08-22",
+    "address": "149 University Ave, Apt 8, Springfield",
+    "department": "Computer Science and Engineering",
+    "course": "B.Tech Computer Science",
+    "semester": 1,
+    "admissionDate": "2026-01-15",
+    "enrollmentStatus": "Active",
+    "attendancePercentage": 100,
+    "gpa": 3.6,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.6,
+        "marks": 90,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2026-01-15T09:00:00.000Z",
+    "updatedAt": "2026-12-18T16:11:19.020Z"
+  },
+  {
+    "id": "stu_009",
+    "studentId": "STU2024009",
+    "fullName": "Lucas Fernandez",
+    "email": "lucas.fernandez@sms.local",
+    "phoneNumber": "+1 (555) 301-1008",
+    "gender": "Male",
+    "dateOfBirth": "2005-09-25",
+    "address": "156 University Ave, Apt 9, Springfield",
+    "department": "Information Technology",
+    "course": "B.Tech Information Technology",
+    "semester": 5,
+    "admissionDate": "2024-08-14",
+    "enrollmentStatus": "Active",
+    "attendancePercentage": 85.4,
+    "gpa": 3.38,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.38,
+        "marks": 85,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 3.49,
+        "marks": 87,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 3",
+        "gpa": 3.27,
+        "marks": 82,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 4",
+        "gpa": 3.38,
+        "marks": 85,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 5",
+        "gpa": 3.49,
+        "marks": 87,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2024-08-14T09:00:00.000Z",
+    "updatedAt": "2026-11-09T12:00:00.000Z"
+  },
+  {
+    "id": "stu_010",
+    "studentId": "STU2024010",
+    "fullName": "Hannah Abbott",
+    "email": "hannah.abbott@sms.local",
+    "phoneNumber": "+1 (555) 301-1009",
+    "gender": "Female",
+    "dateOfBirth": "2006-10-01",
+    "address": "163 University Ave, Apt 10, Springfield",
+    "department": "Information Technology",
+    "course": "B.Tech Information Technology",
+    "semester": 6,
+    "admissionDate": "2023-08-16",
+    "enrollmentStatus": "Active",
+    "attendancePercentage": 93.8,
+    "gpa": 3.74,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.74,
+        "marks": 94,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 3.85,
+        "marks": 96,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 3",
+        "gpa": 3.63,
+        "marks": 91,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 4",
+        "gpa": 3.74,
+        "marks": 94,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 5",
+        "gpa": 3.85,
+        "marks": 96,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 6",
+        "gpa": 3.63,
+        "marks": 91,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2023-08-16T09:00:00.000Z",
+    "updatedAt": "2026-11-10T12:00:00.000Z"
+  },
+  {
+    "id": "stu_011",
+    "studentId": "STU2024011",
+    "fullName": "Omar Hassan",
+    "email": "omar.hassan@sms.local",
+    "phoneNumber": "+1 (555) 301-1010",
+    "gender": "Male",
+    "dateOfBirth": "2002-11-04",
+    "address": "170 University Ave, Apt 11, Springfield",
+    "department": "Information Technology",
+    "course": "B.Tech Information Technology",
+    "semester": 4,
+    "admissionDate": "2024-08-18",
+    "enrollmentStatus": "Active",
+    "attendancePercentage": 74.2,
+    "gpa": 2.88,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 2.88,
+        "marks": 72,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 2.99,
+        "marks": 75,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 3",
+        "gpa": 2.77,
+        "marks": 69,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 4",
+        "gpa": 2.88,
+        "marks": 72,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2024-08-18T09:00:00.000Z",
+    "updatedAt": "2026-11-11T12:00:00.000Z"
+  },
+  {
+    "id": "stu_012",
+    "studentId": "STU2024012",
+    "fullName": "Isabella Rossi",
+    "email": "isabella.rossi@sms.local",
+    "phoneNumber": "+1 (555) 301-1011",
+    "gender": "Female",
+    "dateOfBirth": "2003-12-07",
+    "address": "177 University Ave, Apt 12, Springfield",
+    "department": "Information Technology",
+    "course": "B.Tech Information Technology",
+    "semester": 3,
+    "admissionDate": "2025-08-11",
+    "enrollmentStatus": "Active",
+    "attendancePercentage": 89.6,
+    "gpa": 3.59,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.59,
+        "marks": 90,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 3.7,
+        "marks": 93,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 3",
+        "gpa": 3.48,
+        "marks": 87,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2025-08-11T09:00:00.000Z",
+    "updatedAt": "2026-11-12T12:00:00.000Z"
+  },
+  {
+    "id": "stu_013",
+    "studentId": "STU2024013",
+    "fullName": "Devon Carter",
+    "email": "devon.carter@sms.local",
+    "phoneNumber": "+1 (555) 301-1012",
+    "gender": "Other",
+    "dateOfBirth": "2004-01-10",
+    "address": "184 University Ave, Apt 13, Springfield",
+    "department": "Information Technology",
+    "course": "B.Tech Information Technology",
+    "semester": 7,
+    "admissionDate": "2023-01-20",
+    "enrollmentStatus": "Inactive",
+    "attendancePercentage": 81,
+    "gpa": 3.21,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.21,
+        "marks": 80,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 3.32,
+        "marks": 83,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 3",
+        "gpa": 3.1,
+        "marks": 78,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 4",
+        "gpa": 3.21,
+        "marks": 80,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 5",
+        "gpa": 3.32,
+        "marks": 83,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 6",
+        "gpa": 3.1,
+        "marks": 78,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 7",
+        "gpa": 3.21,
+        "marks": 80,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2023-01-20T09:00:00.000Z",
+    "updatedAt": "2026-11-13T12:00:00.000Z"
+  },
+  {
+    "id": "stu_014",
+    "studentId": "STU2024014",
+    "fullName": "Riya Kulkarni",
+    "email": "riya.kulkarni@sms.local",
+    "phoneNumber": "+1 (555) 301-1013",
+    "gender": "Female",
+    "dateOfBirth": "2005-02-13",
+    "address": "191 University Ave, Apt 14, Springfield",
+    "department": "Information Technology",
+    "course": "B.Tech Information Technology",
+    "semester": 2,
+    "admissionDate": "2025-08-14",
+    "enrollmentStatus": "Active",
+    "attendancePercentage": 95.5,
+    "gpa": 3.85,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.85,
+        "marks": 96,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 3.96,
+        "marks": 99,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2025-08-14T09:00:00.000Z",
+    "updatedAt": "2026-11-14T12:00:00.000Z"
+  },
+  {
+    "id": "stu_015",
+    "studentId": "STU2024015",
+    "fullName": "Julian Park",
+    "email": "julian.park@sms.local",
+    "phoneNumber": "+1 (555) 301-1014",
+    "gender": "Male",
+    "dateOfBirth": "2006-03-16",
+    "address": "198 University Ave, Apt 15, Springfield",
+    "department": "Information Technology",
+    "course": "B.Tech Information Technology",
+    "semester": 8,
+    "admissionDate": "2022-08-12",
+    "enrollmentStatus": "Graduated",
+    "attendancePercentage": 87.3,
+    "gpa": 3.49,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.49,
+        "marks": 87,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 3.6,
+        "marks": 90,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 3",
+        "gpa": 3.38,
+        "marks": 85,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 4",
+        "gpa": 3.49,
+        "marks": 87,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 5",
+        "gpa": 3.6,
+        "marks": 90,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 6",
+        "gpa": 3.38,
+        "marks": 85,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 7",
+        "gpa": 3.49,
+        "marks": 87,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 8",
+        "gpa": 3.6,
+        "marks": 90,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2022-08-12T09:00:00.000Z",
+    "updatedAt": "2026-11-15T12:00:00.000Z"
+  },
+  {
+    "id": "stu_016",
+    "studentId": "STU2024016",
+    "fullName": "Nadia Kowalski",
+    "email": "nadia.kowalski@sms.local",
+    "phoneNumber": "+1 (555) 301-1015",
+    "gender": "Female",
+    "dateOfBirth": "2002-04-19",
+    "address": "205 University Ave, Apt 16, Springfield",
+    "department": "Electronics and Communication",
+    "course": "B.Tech Electronics & Comm.",
+    "semester": 5,
+    "admissionDate": "2024-08-11",
+    "enrollmentStatus": "Active",
+    "attendancePercentage": 91.2,
+    "gpa": 3.64,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.64,
+        "marks": 91,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 3.75,
+        "marks": 94,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 3",
+        "gpa": 3.53,
+        "marks": 88,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 4",
+        "gpa": 3.64,
+        "marks": 91,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 5",
+        "gpa": 3.75,
+        "marks": 94,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2024-08-11T09:00:00.000Z",
+    "updatedAt": "2026-11-16T12:00:00.000Z"
+  },
+  {
+    "id": "stu_017",
+    "studentId": "STU2024017",
+    "fullName": "Siddharth Rao",
+    "email": "siddharth.rao@sms.local",
+    "phoneNumber": "+1 (555) 301-1016",
+    "gender": "Male",
+    "dateOfBirth": "2003-05-22",
+    "address": "212 University Ave, Apt 17, Springfield",
+    "department": "Electronics and Communication",
+    "course": "B.Tech Electronics & Comm.",
+    "semester": 6,
+    "admissionDate": "2023-08-15",
+    "enrollmentStatus": "Active",
+    "attendancePercentage": 83.5,
+    "gpa": 3.29,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.29,
+        "marks": 82,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 3.4,
+        "marks": 85,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 3",
+        "gpa": 3.18,
+        "marks": 80,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 4",
+        "gpa": 3.29,
+        "marks": 82,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 5",
+        "gpa": 3.4,
+        "marks": 85,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 6",
+        "gpa": 3.18,
+        "marks": 80,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2023-08-15T09:00:00.000Z",
+    "updatedAt": "2026-11-17T12:00:00.000Z"
+  },
+  {
+    "id": "stu_018",
+    "studentId": "STU2024018",
+    "fullName": "Emma Watson-Bell",
+    "email": "emma.watson.bell@sms.local",
+    "phoneNumber": "+1 (555) 301-1017",
+    "gender": "Female",
+    "dateOfBirth": "2004-06-25",
+    "address": "219 University Ave, Apt 18, Springfield",
+    "department": "Electronics and Communication",
+    "course": "B.Tech Electronics & Comm.",
+    "semester": 4,
+    "admissionDate": "2024-08-19",
+    "enrollmentStatus": "Active",
+    "attendancePercentage": 94,
+    "gpa": 3.78,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.78,
+        "marks": 95,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 3.89,
+        "marks": 97,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 3",
+        "gpa": 3.67,
+        "marks": 92,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 4",
+        "gpa": 3.78,
+        "marks": 95,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2024-08-19T09:00:00.000Z",
+    "updatedAt": "2026-11-18T12:00:00.000Z"
+  },
+  {
+    "id": "stu_019",
+    "studentId": "STU2024019",
+    "fullName": "Mateo Silva",
+    "email": "mateo.silva@sms.local",
+    "phoneNumber": "+1 (555) 301-1018",
+    "gender": "Male",
+    "dateOfBirth": "2005-07-01",
+    "address": "226 University Ave, Apt 19, Springfield",
+    "department": "Electronics and Communication",
+    "course": "B.Tech Electronics & Comm.",
+    "semester": 3,
+    "admissionDate": "2025-08-09",
+    "enrollmentStatus": "Suspended",
+    "attendancePercentage": 58.5,
+    "gpa": 2.42,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 2.42,
+        "marks": 61,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 2.53,
+        "marks": 63,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 3",
+        "gpa": 2.31,
+        "marks": 58,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2025-08-09T09:00:00.000Z",
+    "updatedAt": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": "stu_020",
+    "studentId": "STU2024020",
+    "fullName": "Yuki Takahashi",
+    "email": "yuki.takahashi@sms.local",
+    "phoneNumber": "+1 (555) 301-1019",
+    "gender": "Female",
+    "dateOfBirth": "2006-08-04",
+    "address": "233 University Ave, Apt 20, Springfield",
+    "department": "Electronics and Communication",
+    "course": "B.Tech Electronics & Comm.",
+    "semester": 7,
+    "admissionDate": "2023-01-16",
+    "enrollmentStatus": "Active",
+    "attendancePercentage": 97.1,
+    "gpa": 3.89,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.89,
+        "marks": 97,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 4,
+        "marks": 100,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 3",
+        "gpa": 3.78,
+        "marks": 95,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 4",
+        "gpa": 3.89,
+        "marks": 97,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 5",
+        "gpa": 4,
+        "marks": 100,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 6",
+        "gpa": 3.78,
+        "marks": 95,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 7",
+        "gpa": 3.89,
+        "marks": 97,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2023-01-16T09:00:00.000Z",
+    "updatedAt": "2026-11-20T12:00:00.000Z"
+  },
+  {
+    "id": "stu_021",
+    "studentId": "STU2024021",
+    "fullName": "Caleb Wright",
+    "email": "caleb.wright@sms.local",
+    "phoneNumber": "+1 (555) 301-1020",
+    "gender": "Male",
+    "dateOfBirth": "2002-09-07",
+    "address": "240 University Ave, Apt 21, Springfield",
+    "department": "Electronics and Communication",
+    "course": "B.Tech Electronics & Comm.",
+    "semester": 1,
+    "admissionDate": "2026-01-18",
+    "enrollmentStatus": "Active",
+    "attendancePercentage": 84,
+    "gpa": 3.15,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.15,
+        "marks": 79,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2026-01-18T09:00:00.000Z",
+    "updatedAt": "2026-11-21T12:00:00.000Z"
+  },
+  {
+    "id": "stu_022",
+    "studentId": "STU2024022",
+    "fullName": "Arjun Mehta",
+    "email": "arjun.mehta@sms.local",
+    "phoneNumber": "+1 (555) 301-1021",
+    "gender": "Male",
+    "dateOfBirth": "2003-10-10",
+    "address": "247 University Ave, Apt 22, Springfield",
+    "department": "Mechanical Engineering",
+    "course": "B.Tech Mechanical Engineering",
+    "semester": 5,
+    "admissionDate": "2024-08-13",
+    "enrollmentStatus": "Active",
+    "attendancePercentage": 86.2,
+    "gpa": 3.31,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.31,
+        "marks": 83,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 3.42,
+        "marks": 86,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 3",
+        "gpa": 3.2,
+        "marks": 80,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 4",
+        "gpa": 3.31,
+        "marks": 83,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 5",
+        "gpa": 3.42,
+        "marks": 86,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2024-08-13T09:00:00.000Z",
+    "updatedAt": "2026-11-22T12:00:00.000Z"
+  },
+  {
+    "id": "stu_023",
+    "studentId": "STU2024023",
+    "fullName": "Grace Miller",
+    "email": "grace.miller@sms.local",
+    "phoneNumber": "+1 (555) 301-1022",
+    "gender": "Female",
+    "dateOfBirth": "2004-11-13",
+    "address": "254 University Ave, Apt 23, Springfield",
+    "department": "Mechanical Engineering",
+    "course": "B.Tech Mechanical Engineering",
+    "semester": 6,
+    "admissionDate": "2023-08-17",
+    "enrollmentStatus": "Active",
+    "attendancePercentage": 88.9,
+    "gpa": 3.52,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.52,
+        "marks": 88,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 3.63,
+        "marks": 91,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 3",
+        "gpa": 3.41,
+        "marks": 85,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 4",
+        "gpa": 3.52,
+        "marks": 88,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 5",
+        "gpa": 3.63,
+        "marks": 91,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 6",
+        "gpa": 3.41,
+        "marks": 85,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2023-08-17T09:00:00.000Z",
+    "updatedAt": "2026-11-23T12:00:00.000Z"
+  },
+  {
+    "id": "stu_024",
+    "studentId": "STU2024024",
+    "fullName": "Daniel Cho",
+    "email": "daniel.cho@sms.local",
+    "phoneNumber": "+1 (555) 301-1023",
+    "gender": "Male",
+    "dateOfBirth": "2005-12-16",
+    "address": "261 University Ave, Apt 24, Springfield",
+    "department": "Mechanical Engineering",
+    "course": "B.Tech Mechanical Engineering",
+    "semester": 4,
+    "admissionDate": "2024-08-20",
+    "enrollmentStatus": "Active",
+    "attendancePercentage": 71.4,
+    "gpa": 2.75,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 2.75,
+        "marks": 69,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 2.86,
+        "marks": 72,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 3",
+        "gpa": 2.64,
+        "marks": 66,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 4",
+        "gpa": 2.75,
+        "marks": 69,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2024-08-20T09:00:00.000Z",
+    "updatedAt": "2026-11-24T12:00:00.000Z"
+  },
+  {
+    "id": "stu_025",
+    "studentId": "STU2024025",
+    "fullName": "Fatima Al-Mansoor",
+    "email": "fatima.al.mansoor@sms.local",
+    "phoneNumber": "+1 (555) 301-1024",
+    "gender": "Female",
+    "dateOfBirth": "2006-01-19",
+    "address": "268 University Ave, Apt 25, Springfield",
+    "department": "Mechanical Engineering",
+    "course": "B.Tech Mechanical Engineering",
+    "semester": 3,
+    "admissionDate": "2025-08-13",
+    "enrollmentStatus": "Active",
+    "attendancePercentage": 92.4,
+    "gpa": 3.68,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.68,
+        "marks": 92,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 3.79,
+        "marks": 95,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 3",
+        "gpa": 3.57,
+        "marks": 89,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2025-08-13T09:00:00.000Z",
+    "updatedAt": "2026-11-25T12:00:00.000Z"
+  },
+  {
+    "id": "stu_026",
+    "studentId": "STU2024026",
+    "fullName": "Samuel Adeyemi",
+    "email": "samuel.adeyemi@sms.local",
+    "phoneNumber": "+1 (555) 301-1025",
+    "gender": "Male",
+    "dateOfBirth": "2002-02-22",
+    "address": "275 University Ave, Apt 26, Springfield",
+    "department": "Mechanical Engineering",
+    "course": "B.Tech Mechanical Engineering",
+    "semester": 7,
+    "admissionDate": "2023-01-22",
+    "enrollmentStatus": "Inactive",
+    "attendancePercentage": 77.8,
+    "gpa": 3.05,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.05,
+        "marks": 76,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 3.16,
+        "marks": 79,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 3",
+        "gpa": 2.94,
+        "marks": 74,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 4",
+        "gpa": 3.05,
+        "marks": 76,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 5",
+        "gpa": 3.16,
+        "marks": 79,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 6",
+        "gpa": 2.94,
+        "marks": 74,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 7",
+        "gpa": 3.05,
+        "marks": 76,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2023-01-22T09:00:00.000Z",
+    "updatedAt": "2026-11-01T12:00:00.000Z"
+  },
+  {
+    "id": "stu_027",
+    "studentId": "STU2024027",
+    "fullName": "Elena Popov",
+    "email": "elena.popov@sms.local",
+    "phoneNumber": "+1 (555) 301-1026",
+    "gender": "Female",
+    "dateOfBirth": "2003-03-25",
+    "address": "282 University Ave, Apt 27, Springfield",
+    "department": "Mechanical Engineering",
+    "course": "B.Tech Mechanical Engineering",
+    "semester": 2,
+    "admissionDate": "2025-08-15",
+    "enrollmentStatus": "Active",
+    "attendancePercentage": 89,
+    "gpa": 3.44,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.44,
+        "marks": 86,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 3.55,
+        "marks": 89,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2025-08-15T09:00:00.000Z",
+    "updatedAt": "2026-11-02T12:00:00.000Z"
+  },
+  {
+    "id": "stu_028",
+    "studentId": "STU2024028",
+    "fullName": "Victor Hugo",
+    "email": "victor.hugo@sms.local",
+    "phoneNumber": "+1 (555) 301-1027",
+    "gender": "Male",
+    "dateOfBirth": "2004-04-01",
+    "address": "289 University Ave, Apt 28, Springfield",
+    "department": "Civil Engineering",
+    "course": "B.Tech Civil Engineering",
+    "semester": 5,
+    "admissionDate": "2024-08-16",
+    "enrollmentStatus": "Active",
+    "attendancePercentage": 82.6,
+    "gpa": 3.18,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.18,
+        "marks": 80,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 3.29,
+        "marks": 82,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 3",
+        "gpa": 3.07,
+        "marks": 77,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 4",
+        "gpa": 3.18,
+        "marks": 80,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 5",
+        "gpa": 3.29,
+        "marks": 82,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2024-08-16T09:00:00.000Z",
+    "updatedAt": "2026-11-03T12:00:00.000Z"
+  },
+  {
+    "id": "stu_029",
+    "studentId": "STU2024029",
+    "fullName": "Kira Lindqvist",
+    "email": "kira.lindqvist@sms.local",
+    "phoneNumber": "+1 (555) 301-1028",
+    "gender": "Female",
+    "dateOfBirth": "2005-05-04",
+    "address": "296 University Ave, Apt 29, Springfield",
+    "department": "Civil Engineering",
+    "course": "B.Tech Civil Engineering",
+    "semester": 6,
+    "admissionDate": "2023-08-18",
+    "enrollmentStatus": "Active",
+    "attendancePercentage": 93,
+    "gpa": 3.71,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.71,
+        "marks": 93,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 3.82,
+        "marks": 96,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 3",
+        "gpa": 3.6,
+        "marks": 90,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 4",
+        "gpa": 3.71,
+        "marks": 93,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 5",
+        "gpa": 3.82,
+        "marks": 96,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 6",
+        "gpa": 3.6,
+        "marks": 90,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2023-08-18T09:00:00.000Z",
+    "updatedAt": "2026-11-04T12:00:00.000Z"
+  },
+  {
+    "id": "stu_030",
+    "studentId": "STU2024030",
+    "fullName": "Rohan Deshmukh",
+    "email": "rohan.deshmukh@sms.local",
+    "phoneNumber": "+1 (555) 301-1029",
+    "gender": "Male",
+    "dateOfBirth": "2006-06-07",
+    "address": "303 University Ave, Apt 30, Springfield",
+    "department": "Civil Engineering",
+    "course": "B.Tech Civil Engineering",
+    "semester": 4,
+    "admissionDate": "2024-08-21",
+    "enrollmentStatus": "Active",
+    "attendancePercentage": 76.5,
+    "gpa": 2.95,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 2.95,
+        "marks": 74,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 3.06,
+        "marks": 77,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 3",
+        "gpa": 2.84,
+        "marks": 71,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 4",
+        "gpa": 2.95,
+        "marks": 74,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2024-08-21T09:00:00.000Z",
+    "updatedAt": "2026-11-05T12:00:00.000Z"
+  },
+  {
+    "id": "stu_031",
+    "studentId": "STU2024031",
+    "fullName": "Amara Okafor",
+    "email": "amara.okafor@sms.local",
+    "phoneNumber": "+1 (555) 301-1030",
+    "gender": "Female",
+    "dateOfBirth": "2002-07-10",
+    "address": "310 University Ave, Apt 31, Springfield",
+    "department": "Civil Engineering",
+    "course": "B.Tech Civil Engineering",
+    "semester": 3,
+    "admissionDate": "2025-08-12",
+    "enrollmentStatus": "Active",
+    "attendancePercentage": 90.3,
+    "gpa": 3.56,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.56,
+        "marks": 89,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 3.67,
+        "marks": 92,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 3",
+        "gpa": 3.45,
+        "marks": 86,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2025-08-12T09:00:00.000Z",
+    "updatedAt": "2026-11-06T12:00:00.000Z"
+  },
+  {
+    "id": "stu_032",
+    "studentId": "STU2024032",
+    "fullName": "Benjamin Hayes",
+    "email": "benjamin.hayes@sms.local",
+    "phoneNumber": "+1 (555) 301-1031",
+    "gender": "Male",
+    "dateOfBirth": "2003-08-13",
+    "address": "317 University Ave, Apt 32, Springfield",
+    "department": "Civil Engineering",
+    "course": "B.Tech Civil Engineering",
+    "semester": 8,
+    "admissionDate": "2022-08-14",
+    "enrollmentStatus": "Graduated",
+    "attendancePercentage": 86,
+    "gpa": 3.4,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.4,
+        "marks": 85,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 2",
+        "gpa": 3.51,
+        "marks": 88,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 3",
+        "gpa": 3.29,
+        "marks": 82,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 4",
+        "gpa": 3.4,
+        "marks": 85,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 5",
+        "gpa": 3.51,
+        "marks": 88,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 6",
+        "gpa": 3.29,
+        "marks": 82,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 7",
+        "gpa": 3.4,
+        "marks": 85,
+        "credits": 20
+      },
+      {
+        "semester": "Sem 8",
+        "gpa": 3.51,
+        "marks": 88,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2022-08-14T09:00:00.000Z",
+    "updatedAt": "2026-11-07T12:00:00.000Z"
+  },
+  {
+    "id": "stu_1797609860334_kv60",
+    "studentId": "SUMIT112",
+    "fullName": "sumit yadav",
+    "email": "sumit123@gmail.com",
+    "phoneNumber": "+9779809669499",
+    "gender": "Male",
+    "dateOfBirth": "2000-05-04",
+    "address": "near janakpur",
+    "department": "Computer Science and Engineering",
+    "course": "B.Tech Computer Science",
+    "semester": 1,
+    "admissionDate": "2026-12-18",
+    "enrollmentStatus": "Active",
+    "attendancePercentage": 100,
+    "gpa": 0,
+    "profileImage": "",
+    "academicHistory": [
+      {
+        "semester": "Sem 1",
+        "gpa": 3.2,
+        "marks": 80,
+        "credits": 20
+      }
+    ],
+    "createdAt": "2026-12-18T16:04:20.334Z",
+    "updatedAt": "2026-12-18T16:11:19.020Z"
+  }
+]

@@ -1,0 +1,49 @@
+[
+  {
+    "id": "bat_cse_2024",
+    "batchId": "BAT-CSE-2024",
+    "name": "CSE Batch 2024–2028",
+    "admissionYear": 2024,
+    "department": "Computer Science and Engineering",
+    "course": "B.Tech Computer Science",
+    "sections": [
+      {
+        "name": "Section A",
+        "classroom": "Block A - Room 301",
+        "classTeacherId": "TCH1001",
+        "classTeacherName": "Dr. Eleanor Vance",
+        "capacity": 60
+      },
+      {
+        "name": "Section B",
+        "classroom": "Block A - Room 302",
+        "classTeacherId": "TCH1001",
+        "classTeacherName": "Dr. Eleanor Vance",
+        "capacity": 60
+      }
+    ],
+    "status": "Active",
+    "createdAt": "2024-08-01T09:00:00.000Z",
+    "updatedAt": "2026-12-18T16:20:07.326Z"
+  },
+  {
+    "id": "bat_it_2024",
+    "batchId": "BAT-IT-2024",
+    "name": "IT Batch 2024–2028",
+    "admissionYear": 2024,
+    "department": "Information Technology",
+    "course": "B.Tech Information Technology",
+    "sections": [
+      {
+        "name": "Section A",
+        "classroom": "Block B - Room 204",
+        "classTeacherId": "TCH1002",
+        "classTeacherName": "Dr. Marcus Chen",
+        "capacity": 60
+      }
+    ],
+    "status": "Active",
+    "createdAt": "2024-08-01T09:00:00.000Z",
+    "updatedAt": "2026-12-18T16:20:07.326Z"
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "apr_seed_1",
+    "studentId": "STU2024001",
+    "requesterName": "Aarav Sharma",
+    "requesterRole": "student",
+    "requestType": "Document Request",
+    "details": "Requesting official Bonafide Certificate for internship application.",
+    "status": "Pending",
+    "reviewedBy": null,
+    "remarks": "",
+    "createdAt": "2026-12-16T10:00:00.000Z",
+    "updatedAt": "2026-12-16T10:00:00.000Z"
+  }
+]

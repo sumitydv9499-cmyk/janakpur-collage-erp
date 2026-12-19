@@ -1,0 +1,15 @@
+[
+  {
+    "id": "mat_seed_1",
+    "title": "Distributed Consensus & Raft Lecture Notes",
+    "subject": "Distributed Systems",
+    "department": "Computer Science and Engineering",
+    "semester": 5,
+    "description": "Comprehensive lecture notes covering leader election, log replication, and fault tolerance.",
+    "fileName": null,
+    "filePath": null,
+    "uploadedById": "usr_teacher_1",
+    "uploadedByName": "Dr. Eleanor Vance",
+    "createdAt": "2026-12-10T10:00:00.000Z"
+  }
+]

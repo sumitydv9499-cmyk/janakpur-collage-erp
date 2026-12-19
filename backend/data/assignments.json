@@ -1,0 +1,15 @@
+[
+  {
+    "id": "asg_seed_1",
+    "title": "Implement Raft Leader Election Simulation",
+    "subject": "Distributed Systems",
+    "department": "Computer Science and Engineering",
+    "semester": 5,
+    "dueDate": "2026-12-28",
+    "maxMarks": 100,
+    "description": "Submit a brief architectural summary and test results for a 5-node Raft election simulation.",
+    "createdById": "usr_teacher_1",
+    "createdByName": "Dr. Eleanor Vance",
+    "createdAt": "2026-12-12T09:00:00.000Z"
+  }
+]
